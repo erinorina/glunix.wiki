@@ -1,4 +1,4 @@
-### Welcome to the Linux Memowiki!
+### Welcome to the Linux-MemoWiki!
 
 # xrandr
 4 bureaux en grille sur 1 seul ecran 1080p  
