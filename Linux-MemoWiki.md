@@ -1,5 +1,5 @@
 ### Welcome to the Linux-MemoWiki!
-
+test commit
 # xrandr
 4 bureaux en grille sur 1 seul ecran 1080p  
 `xrandr --output eDP-1 --fb 3840x2160 --scale 2x2 --panning 3840x2160`  
